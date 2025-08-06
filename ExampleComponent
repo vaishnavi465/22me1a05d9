@@ -1,0 +1,20 @@
+// src/components/ExampleComponent.js
+
+import React from 'react';
+import { Log } from '../utils/logger'; 
+
+function ExampleComponent() {
+  const handleClick = async () => {
+    await Log(
+      'ExampleComponent:handleClick',
+      'INFO',
+      'ExampleComponent',
+      'User clicked the shorten button'
+    );
+    alert('Log called!');
+  };
+
+  return <button onClick={handleClick}>Click Me</button>;
+}
+
+export default ExampleComponent;
